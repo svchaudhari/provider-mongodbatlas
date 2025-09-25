@@ -1,0 +1,10 @@
+apiVersion: mongodbatlas.crossplane.io/v1alpha1
+kind: Project
+metadata:
+  name: example-project
+spec:
+  forProvider:
+    orgId: "68d434dbc63e9017da22a474"
+  providerConfigRef:
+    name: default-aws-secrets
+

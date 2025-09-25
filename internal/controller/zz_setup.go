@@ -60,7 +60,6 @@ import (
 	instance "github.com/crossplane-contrib/provider-mongodbatlas/internal/controller/serverless/instance"
 	partyintegration "github.com/crossplane-contrib/provider-mongodbatlas/internal/controller/third/partyintegration"
 	authenticationdatabaseuser "github.com/crossplane-contrib/provider-mongodbatlas/internal/controller/x509/authenticationdatabaseuser"
-  "github.com/crossplane-contrib/provider-mongodbatlas/internal/clients/aws"
 )
 
 // Setup creates all controllers with the supplied logger and adds them to

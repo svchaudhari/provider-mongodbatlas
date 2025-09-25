@@ -4,6 +4,6 @@ metadata:
   name: example-project
 spec:
   forProvider:
-    orgId: "<mongodb atlas organization ID>"
+    orgId: "68d3ac3eaa417d4bfa062c7c"
   providerConfigRef:
-    name: default
+    name: default-aws-secrets

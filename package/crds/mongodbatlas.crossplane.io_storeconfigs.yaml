@@ -3,8 +3,7 @@ apiVersion: apiextensions.k8s.io/v1
 kind: CustomResourceDefinition
 metadata:
   annotations:
-    controller-gen.kubebuilder.io/version: v0.8.0
-  creationTimestamp: null
+    controller-gen.kubebuilder.io/version: v0.19.0
   name: storeconfigs.mongodbatlas.crossplane.io
 spec:
   group: mongodbatlas.crossplane.io
@@ -36,14 +35,19 @@ spec:
           details.
         properties:
           apiVersion:
-            description: 'APIVersion defines the versioned schema of this representation
-              of an object. Servers should convert recognized schemas to the latest
-              internal value, and may reject unrecognized values. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources'
+            description: |-
+              APIVersion defines the versioned schema of this representation of an object.
+              Servers should convert recognized schemas to the latest internal value, and
+              may reject unrecognized values.
+              More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#resources
             type: string
           kind:
-            description: 'Kind is a string value representing the REST resource this
-              object represents. Servers may infer this from the endpoint the client
-              submits requests to. Cannot be updated. In CamelCase. More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds'
+            description: |-
+              Kind is a string value representing the REST resource this object represents.
+              Servers may infer this from the endpoint the client submits requests to.
+              Cannot be updated.
+              In CamelCase.
+              More info: https://git.k8s.io/community/contributors/devel/sig-architecture/api-conventions.md#types-kinds
             type: string
           metadata:
             type: object
@@ -51,24 +55,26 @@ spec:
             description: A StoreConfigSpec defines the desired state of a ProviderConfig.
             properties:
               defaultScope:
-                description: DefaultScope used for scoping secrets for "cluster-scoped"
-                  resources. If store type is "Kubernetes", this would mean the default
-                  namespace to store connection secrets for cluster scoped resources.
+                description: |-
+                  DefaultScope used for scoping secrets for "cluster-scoped" resources.
+                  If store type is "Kubernetes", this would mean the default namespace to
+                  store connection secrets for cluster scoped resources.
                   In case of "Vault", this would be used as the default parent path.
                   Typically, should be set as Crossplane installation namespace.
                 type: string
               kubernetes:
-                description: Kubernetes configures a Kubernetes secret store. If the
-                  "type" is "Kubernetes" but no config provided, in cluster config
+                description: |-
+                  Kubernetes configures a Kubernetes secret store.
+                  If the "type" is "Kubernetes" but no config provided, in cluster config
                   will be used.
                 properties:
                   auth:
                     description: Credentials used to connect to the Kubernetes API.
                     properties:
                       env:
-                        description: Env is a reference to an environment variable
-                          that contains credentials that must be used to connect to
-                          the provider.
+                        description: |-
+                          Env is a reference to an environment variable that contains credentials
+                          that must be used to connect to the provider.
                         properties:
                           name:
                             description: Name is the name of an environment variable.
@@ -77,9 +83,9 @@ spec:
                         - name
                         type: object
                       fs:
-                        description: Fs is a reference to a filesystem location that
-                          contains credentials that must be used to connect to the
-                          provider.
+                        description: |-
+                          Fs is a reference to a filesystem location that contains credentials that
+                          must be used to connect to the provider.
                         properties:
                           path:
                             description: Path is a filesystem path.
@@ -88,9 +94,9 @@ spec:
                         - path
                         type: object
                       secretRef:
-                        description: A SecretRef is a reference to a secret key that
-                          contains the credentials that must be used to connect to
-                          the provider.
+                        description: |-
+                          A SecretRef is a reference to a secret key that contains the credentials
+                          that must be used to connect to the provider.
                         properties:
                           key:
                             description: The key to select.
@@ -122,9 +128,10 @@ spec:
                 type: object
               type:
                 default: Kubernetes
-                description: Type configures which secret store to be used. Only the
-                  configuration block for this store will be used and others will
-                  be ignored if provided. Default is Kubernetes.
+                description: |-
+                  Type configures which secret store to be used. Only the configuration
+                  block for this store will be used and others will be ignored if provided.
+                  Default is Kubernetes.
                 type: string
               vault:
                 description: Vault configures a Vault secret store.
@@ -139,9 +146,9 @@ spec:
                         description: Token configures Token Auth for Vault.
                         properties:
                           env:
-                            description: Env is a reference to an environment variable
-                              that contains credentials that must be used to connect
-                              to the provider.
+                            description: |-
+                              Env is a reference to an environment variable that contains credentials
+                              that must be used to connect to the provider.
                             properties:
                               name:
                                 description: Name is the name of an environment variable.
@@ -150,9 +157,9 @@ spec:
                             - name
                             type: object
                           fs:
-                            description: Fs is a reference to a filesystem location
-                              that contains credentials that must be used to connect
-                              to the provider.
+                            description: |-
+                              Fs is a reference to a filesystem location that contains credentials that
+                              must be used to connect to the provider.
                             properties:
                               path:
                                 description: Path is a filesystem path.
@@ -161,9 +168,9 @@ spec:
                             - path
                             type: object
                           secretRef:
-                            description: A SecretRef is a reference to a secret key
-                              that contains the credentials that must be used to connect
-                              to the provider.
+                            description: |-
+                              A SecretRef is a reference to a secret key that contains the credentials
+                              that must be used to connect to the provider.
                             properties:
                               key:
                                 description: The key to select.
@@ -197,9 +204,9 @@ spec:
                     description: CABundle configures CA bundle for Vault Server.
                     properties:
                       env:
-                        description: Env is a reference to an environment variable
-                          that contains credentials that must be used to connect to
-                          the provider.
+                        description: |-
+                          Env is a reference to an environment variable that contains credentials
+                          that must be used to connect to the provider.
                         properties:
                           name:
                             description: Name is the name of an environment variable.
@@ -208,9 +215,9 @@ spec:
                         - name
                         type: object
                       fs:
-                        description: Fs is a reference to a filesystem location that
-                          contains credentials that must be used to connect to the
-                          provider.
+                        description: |-
+                          Fs is a reference to a filesystem location that contains credentials that
+                          must be used to connect to the provider.
                         properties:
                           path:
                             description: Path is a filesystem path.
@@ -219,9 +226,9 @@ spec:
                         - path
                         type: object
                       secretRef:
-                        description: A SecretRef is a reference to a secret key that
-                          contains the credentials that must be used to connect to
-                          the provider.
+                        description: |-
+                          A SecretRef is a reference to a secret key that contains the credentials
+                          that must be used to connect to the provider.
                         properties:
                           key:
                             description: The key to select.
@@ -256,7 +263,9 @@ spec:
                     type: string
                   version:
                     default: v2
-                    description: Version of the KV Secrets engine of Vault. https://www.vaultproject.io/docs/secrets/kv
+                    description: |-
+                      Version of the KV Secrets engine of Vault.
+                      https://www.vaultproject.io/docs/secrets/kv
                     type: string
                 required:
                 - auth
@@ -275,13 +284,15 @@ spec:
                   description: A Condition that may apply to a resource.
                   properties:
                     lastTransitionTime:
-                      description: LastTransitionTime is the last time this condition
-                        transitioned from one status to another.
+                      description: |-
+                        LastTransitionTime is the last time this condition transitioned from one
+                        status to another.
                       format: date-time
                       type: string
                     message:
-                      description: A Message containing details about this condition's
-                        last transition from one status to another, if any.
+                      description: |-
+                        A Message containing details about this condition's last transition from
+                        one status to another, if any.
                       type: string
                     reason:
                       description: A Reason for this condition's last transition from
@@ -292,8 +303,9 @@ spec:
                         False, or Unknown?
                       type: string
                     type:
-                      description: Type of this condition. At most one of each condition
-                        type may apply to a resource at any point in time.
+                      description: |-
+                        Type of this condition. At most one of each condition type may apply to
+                        a resource at any point in time.
                       type: string
                   required:
                   - lastTransitionTime
@@ -310,9 +322,3 @@ spec:
     storage: true
     subresources:
       status: {}
-status:
-  acceptedNames:
-    kind: ""
-    plural: ""
-  conditions: []
-  storedVersions: []
