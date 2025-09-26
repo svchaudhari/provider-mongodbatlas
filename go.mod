@@ -1,4 +1,4 @@
-module github.com/crossplane-contrib/provider-mongodbatlas
+module github.com/svchaudhari/provider-mongodbatlas
 
 go 1.19
 

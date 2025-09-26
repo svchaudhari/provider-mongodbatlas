@@ -2,13 +2,13 @@
 # Setup Project
 
 PROJECT_NAME := provider-mongodbatlas
-PROJECT_REPO := github.com/crossplane-contrib/$(PROJECT_NAME)
+PROJECT_REPO := github.com/svchaudhari/$(PROJECT_NAME)
 
-export TERRAFORM_VERSION := 1.4.6
+export TERRAFORM_VERSION := 1.7.1
 
-export TERRAFORM_PROVIDER_SOURCE := terraform-providers/mongodbatlas
+export TERRAFORM_PROVIDER_SOURCE := mongodb/mongodbatlas
 export TERRAFORM_PROVIDER_REPO ?= https://github.com/mongodb/terraform-provider-mongodbatlas
-export TERRAFORM_PROVIDER_VERSION := 1.9.0
+export TERRAFORM_PROVIDER_VERSION := 2.0.0
 export TERRAFORM_PROVIDER_DOWNLOAD_NAME := terraform-provider-mongodbatlas
 export TERRAFORM_PROVIDER_DOWNLOAD_URL_PREFIX := https://releases.hashicorp.com/$(TERRAFORM_PROVIDER_DOWNLOAD_NAME)/$(TERRAFORM_PROVIDER_VERSION)
 export TERRAFORM_NATIVE_PROVIDER_BINARY := terraform-provider-mongodbatlas_v1.9.0
@@ -60,19 +60,19 @@ UPTEST_VERSION = v0.5.0
 # ====================================================================================
 # Setup Images
 
-REGISTRY_ORGS ?= xpkg.upbound.io/crossplane-contrib
+REGISTRY_ORGS ?= svchaudhari
 IMAGES = $(PROJECT_NAME)
 -include build/makelib/imagelight.mk
 
 # ====================================================================================
 # Setup XPKG
 
-XPKG_REG_ORGS ?= xpkg.upbound.io/crossplane-contrib
+#XPKG_REG_ORGS ?= xpkg.upbound.io/crossplane-contrib
 # NOTE(hasheddan): skip promoting on xpkg.upbound.io as channel tags are
 # inferred.
-XPKG_REG_ORGS_NO_PROMOTE ?= xpkg.upbound.io/crossplane-contrib
-XPKGS = $(PROJECT_NAME)
--include build/makelib/xpkg.mk
+#XPKG_REG_ORGS_NO_PROMOTE ?= xpkg.upbound.io/crossplane-contrib
+#XPKGS = $(PROJECT_NAME)
+#-include build/makelib/xpkg.mk
 
 # ====================================================================================
 # Fallthrough

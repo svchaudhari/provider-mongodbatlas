@@ -30,7 +30,7 @@ import (
 	"github.com/upbound/upjet/pkg/terraform"
 	ctrl "sigs.k8s.io/controller-runtime"
 
-	v1alpha1 "github.com/crossplane-contrib/provider-mongodbatlas/apis/search/v1alpha1"
+	v1alpha1 "github.com/svchaudhari/provider-mongodbatlas/apis/search/v1alpha1"
 )
 
 // Setup adds a controller that reconciles Index managed resources.

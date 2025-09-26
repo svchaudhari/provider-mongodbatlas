@@ -19,9 +19,10 @@ package v1alpha1
 
 import (
 	"context"
-	common "github.com/crossplane-contrib/provider-mongodbatlas/config/common"
+
 	reference "github.com/crossplane/crossplane-runtime/pkg/reference"
 	errors "github.com/pkg/errors"
+	common "github.com/svchaudhari/provider-mongodbatlas/config/common"
 	client "sigs.k8s.io/controller-runtime/pkg/client"
 )
 

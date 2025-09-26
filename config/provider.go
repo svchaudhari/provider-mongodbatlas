@@ -22,14 +22,14 @@ import (
 
 	ujconfig "github.com/upbound/upjet/pkg/config"
 
-	"github.com/crossplane-contrib/provider-mongodbatlas/config/database"
-	"github.com/crossplane-contrib/provider-mongodbatlas/config/mongodbatlas"
-	"github.com/crossplane-contrib/provider-mongodbatlas/config/project"
+	"github.com/svchaudhari/provider-mongodbatlas/config/database"
+	"github.com/svchaudhari/provider-mongodbatlas/config/mongodbatlas"
+	"github.com/svchaudhari/provider-mongodbatlas/config/project"
 )
 
 const (
 	resourcePrefix = "mongodbatlas"
-	modulePath     = "github.com/crossplane-contrib/provider-mongodbatlas"
+	modulePath     = "github.com/svchaudhari/provider-mongodbatlas"
 )
 
 //go:embed schema.json

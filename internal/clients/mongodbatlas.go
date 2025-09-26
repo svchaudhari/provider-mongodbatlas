@@ -5,8 +5,8 @@ import (
     "encoding/json"
     "log"
 
-    "github.com/crossplane-contrib/provider-mongodbatlas/apis/v1alpha1"
-    awsclient "github.com/crossplane-contrib/provider-mongodbatlas/internal/clients/aws"
+    "github.com/svchaudhari/provider-mongodbatlas/apis/v1alpha1"
+    awsclient "github.com/svchaudhari/provider-mongodbatlas/internal/clients/aws"
     "github.com/crossplane/crossplane-runtime/pkg/resource"
     "github.com/pkg/errors"
     "github.com/upbound/upjet/pkg/terraform"

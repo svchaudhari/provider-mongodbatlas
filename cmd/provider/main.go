@@ -30,10 +30,10 @@ import (
 	ctrl "sigs.k8s.io/controller-runtime"
 	"sigs.k8s.io/controller-runtime/pkg/log/zap"
 
-	"github.com/crossplane-contrib/provider-mongodbatlas/apis"
-	"github.com/crossplane-contrib/provider-mongodbatlas/config"
-	"github.com/crossplane-contrib/provider-mongodbatlas/internal/clients"
-	"github.com/crossplane-contrib/provider-mongodbatlas/internal/controller"
+	"github.com/svchaudhari/provider-mongodbatlas/apis"
+	"github.com/svchaudhari/provider-mongodbatlas/config"
+	"github.com/svchaudhari/provider-mongodbatlas/internal/clients"
+	"github.com/svchaudhari/provider-mongodbatlas/internal/controller"
 )
 
 

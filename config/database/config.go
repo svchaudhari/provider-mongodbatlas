@@ -21,7 +21,7 @@ import (
 
 	"github.com/upbound/upjet/pkg/config"
 
-	"github.com/crossplane-contrib/provider-mongodbatlas/config/common"
+	"github.com/svchaudhari/provider-mongodbatlas/config/common"
 )
 
 // Configure configures the root group
